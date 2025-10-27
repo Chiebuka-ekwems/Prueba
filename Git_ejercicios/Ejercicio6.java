@@ -14,6 +14,6 @@ public class Ejercicio6
        do {
            System.out.println(icontador);
            icontador ++;           
-       } while (inumero <= icontador);
+       } while (inumero >= icontador);
    }
 }
